@@ -1,0 +1,45 @@
+/* Meridyan DM OS - Design System */
+
+/* Spacing: 4px/8px system */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Dark theme - DM table aesthetic */
+  --bg-deep: #0f0d0b;
+  --bg-surface: #1a1714;
+  --bg-elevated: #242019;
+  --bg-card: #1e1b16;
+
+  --text-primary: #e8e4de;
+  --text-secondary: #a8a298;
+  --text-muted: #6b665c;
+
+  --accent-gold: #c9a227;
+  --accent-wood: #8b6914;
+  --accent-warm: #b8860b;
+
+  --border-subtle: rgba(201, 162, 39, 0.15);
+  --border-default: rgba(201, 162, 39, 0.25);
+
+  --success: #4a7c4e;
+  --warning: #b8860b;
+  --error: #a44a3f;
+  --info: #4a6fa5;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --font-serif: 'Crimson Pro', 'Playfair Display', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}

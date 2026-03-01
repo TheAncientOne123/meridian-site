@@ -1,0 +1,294 @@
+{
+  "intro": {
+    "title": "Meridyan",
+    "paragraph1": "Bienvenidos a Meridyan, un mundo donde la fantasía y la realidad se entrelazan en un lienzo de incontables colores y posibilidades. Aquí, cada paso puede llevar a un descubrimiento y cada amanecer promete nuevas aventuras.",
+    "paragraph2": "Las historias de valentía y traición se cuentan con la misma naturalidad que se respira el aire, y la magia es tan común como el viento que susurra a través de los árboles. Las distintas razas y culturas conviven, colisionan y se entrecruzan en una danza de alianzas y conflictos.",
+    "system": "Basado en Vieja Escuela: Viejo Oeste — un sistema simple, dinámico y fácil de entender."
+  },
+  "attributeModifiers": [
+    { "min": 3, "max": 3, "modifier": -2 },
+    { "min": 4, "max": 6, "modifier": -1 },
+    { "min": 7, "max": 14, "modifier": 0 },
+    { "min": 15, "max": 17, "modifier": 1 },
+    { "min": 18, "max": 18, "modifier": 2 }
+  ],
+  "races": [
+    {
+      "id": "enano",
+      "name": "Enano",
+      "description": "Reconocidos por su baja estatura, se rumorea que nacieron de los huevos de una gallina gigante. Antiguamente ridiculizados en Meridian, su destino cambió radicalmente gracias a su inmensa riqueza, convirtiéndolos en uno de los grupos más respetados. Ganas un modificador +1 en Fuerza y Defensa.",
+      "movBase": 60,
+      "modifiers": { "FUE": 1, "DEF": 1 },
+      "dadoAguante": "1d10",
+      "talentos": [
+        { "id": "diplomacia-dorada", "name": "Diplomacia Dorada", "description": "Con su talento innato para el comercio y la persuasión, los enanos obtienen un +1 en carisma. Su habilidad para negociar y su astucia en el regateo no solo les permiten forjar alianzas y cerrar tratos con eficacia, sino también sacarlos de un buen aprieto." },
+        { "id": "estirpe-legendaria", "name": "Estirpe legendaria", "description": "Descendientes de los más venerados héroes enanos, aquellos con esta estirpe pueden tirar con ventaja en las pruebas de fuerza. Al heredar este legado, el jugador debe elegir entre fortalecer su robustez con un +1 en defensa o aumentar su potencia muscular con un +1 en fuerza." },
+        { "id": "sentido-subterraneo", "name": "Sentido Subterráneo", "description": "Dado su origen en las profundidades, algunos enanos aún poseen un sentido único para navegar y entender los entornos subterráneos. +1 en instinto y +1 en alerta." },
+        { "id": "maestria-forja", "name": "Maestría en Forja", "description": "Los enanos consiguieron su riqueza en base a la minería y la forja. Pueden reparar armas y armaduras. Dependen del atributo Destreza más 1d8 para comprobar su efectividad. Dado de aguante 1d10." }
+      ]
+    },
+    {
+      "id": "elfo",
+      "name": "Elfo",
+      "description": "Seres vinculados con la naturaleza, cayeron en desgracia después de la guerra, siendo esclavizados por humanos y enanos, lo que ha sembrado un profundo resentimiento generacional. Encontrados en la parte más baja de la pirámide, abundan en el mercado negro. Poseen naturalmente +1 en destreza, subterfugio, supervivencia, alerta e instinto.",
+      "movBase": 30,
+      "modifiers": { "DES": 1, "subterfugio": 1, "supervivencia": 1, "alerta": 1, "instinto": 1 },
+      "dadoAguante": "1d8",
+      "talentos": [
+        { "id": "pies-zorro", "name": "Pies de Zorro", "description": "Capacidad de moverse silenciosamente y pasar desapercibido. Depende de 1d20 para comprobar su efectividad y de la alerta del NPC." },
+        { "id": "ojos-halcon", "name": "Ojos de halcón", "description": "Capacidad de percibir detalles a gran distancia o en condiciones difíciles. +1 en alerta." },
+        { "id": "escape-serpiente", "name": "Escape de serpiente", "description": "El daño recibido se reemplaza por un 1d10. 1-2 pifia, 9-10 éxito, 3-8 el daño recibido. Solo aplica si el daño es mayor a 10. Perderá un turno. Si llega a 0 PV puede tirar 1d2 para salvarse." },
+        { "id": "sabiduria-ancestral", "name": "Sabiduría Ancestral", "description": "Heredan la memoria colectiva de los elfos. +1 en Sabiduría y +1 en manipulación. Dado de aguante 1d8." }
+      ]
+    },
+    {
+      "id": "autonomo",
+      "name": "Autónomo",
+      "description": "Creaciones bélicas de los Aerianos. Después de reconfigurados tras la guerra fueron humanos para convertirse en sirvientes devotos. Su lealtad hacia los humanos es inquebrantable. Carecen de malicia y poseen una inocencia que los orienta hacia el bienestar de sus amos. +2 Fuerza, +1 Destreza, +2 Constitución, +2 Inteligencia.",
+      "movBase": 40,
+      "modifiers": { "FUE": 2, "DES": 1, "CON": 2, "INT": 2 },
+      "dadoAguante": "1d10",
+      "talentos": [
+        { "id": "recarga-solar", "name": "Recarga solar", "description": "Equipado con paneles solares para cargarse con la luz del sol." },
+        { "id": "protocolo-combate", "name": "Protocolo de Combate", "description": "Crítico 18-20. Tira con Ventaja en enfrentamientos." },
+        { "id": "modulo-curacion", "name": "Módulo de curación", "description": "Elabora vendas para su amo, 3 veces por día. Para recargar: tela, plantas curativas y metal." },
+        { "id": "reparacion-automatica", "name": "Reparación automática", "description": "Autorepararse en situaciones críticas, pierde 1 turno. Vida curada: 1d8 (1 = pifia)." }
+      ]
+    },
+    {
+      "id": "humano",
+      "name": "Humano",
+      "description": "La raza más abundante y diversa en Meridyan, los victoriosos de la guerra. Su falta de modificadores específicos refleja su naturaleza equilibrada y versatilidad. Esta adaptabilidad es su mayor fortaleza.",
+      "movBase": 50,
+      "modifiers": {},
+      "dadoAguante": "1d8",
+      "talentos": [
+        { "id": "espiritu-inquebrantable", "name": "Espíritu Inquebrantable", "description": "+1 Fuerza, +1 Constitución, +1 Defensa, +1 Destreza." },
+        { "id": "lider-nato", "name": "Líder nato", "description": "+2 Comunicación, +2 Carisma, +1 Inteligencia. Durante un enfrentamiento pueden motivar a sus compañeros (+1 modificadores). Recarga: 1 día." },
+        { "id": "todo-terreno", "name": "Todo terreno", "description": "+2 Supervivencia y +1 Instinto." },
+        { "id": "genio-cuna", "name": "Genio desde la cuna", "description": "+2 Inteligencia y +1 Sabiduría. Dado de aguante 1d6." }
+      ]
+    },
+    {
+      "id": "salamandras",
+      "name": "Salamandras",
+      "description": "También Manantianos. Seres humanoides con rasgos de salamandra que jugaron un papel crucial en la guerra. Tras el conflicto se integraron como ciudadanos respetados. Mantienen una relación cordial con los humanos por liberarlos del imperio ranamano.",
+      "movBase": 25,
+      "modifiers": {},
+      "dadoAguante": "1d6",
+      "talentos": [
+        { "id": "adaptacion-anfibia", "name": "Adaptación anfibia", "description": "+1 en todos los atributos. +3 en agua o humedad." },
+        { "id": "regeneracion-vivida", "name": "Regeneración Vívida", "description": "Curan heridas automáticamente después de cada enfrentamiento. Pueden curarse durante un turno a cambio de perderlo: 1d5 PV." },
+        { "id": "maestro-camuflaje", "name": "Maestro del camuflaje", "description": "Mimetizarse con el entorno. 1d20 para efectividad." },
+        { "id": "sanacion-acuatica", "name": "Sanación acuática", "description": "+1 Sabiduría e Inteligencia. Sanar compañeros con agua: 1d8 PV restaurados." }
+      ]
+    },
+    {
+      "id": "ranamanos",
+      "name": "Ranamanos",
+      "description": "También Frógidos. En antaño un majestuoso imperio, hoy sin tierra propia. Se ganan la vida como albañil, cazarrecompensas o guardia. El mito de la meritocracia es su motivación. +3 Destreza, -1 Fuerza, -1 Inteligencia.",
+      "movBase": 25,
+      "modifiers": { "DES": 3, "FUE": -1, "INT": -1 },
+      "dadoAguante": "1d10",
+      "talentos": [
+        { "id": "maestro-oficios", "name": "Maestro de oficios", "description": "+1 en todos los modificadores de cualquier Clase." },
+        { "id": "agilidad-anfibia", "name": "Agilidad Anfibia", "description": "+1 en Destreza." },
+        { "id": "superviviente-pantano", "name": "Superviviente del pantano", "description": "+2 Supervivencia, +1 en alerta e instinto." },
+        { "id": "gloton-voraz", "name": "Glotón Voraz", "description": "Consumir y almacenar objetos mucho más grandes. Bolso de capacidad sorprendente. Más objetos = cuerpo crece, menor movilidad, más vida." }
+      ]
+    },
+    {
+      "id": "aeriano",
+      "name": "Aeriano",
+      "description": "Inteligencia y sabiduría superiores. Pioneros de los autónomos. Reinan en un reino celestial. Percibidos como arrogantes. Su sociedad podría estar bajo dictadura. Tregua silenciosa con las facciones terrestres. +1 Inteligencia, +1 Sabiduría, -1 Fuerza, -1 Subterfugio.",
+      "movBase": 20,
+      "modifiers": { "INT": 1, "SAB": 1, "FUE": -1, "subterfugio": -1 },
+      "dadoAguante": "1d8",
+      "talentos": [
+        { "id": "ingeniero-celestial", "name": "Ingeniero celestial", "description": "Crear dispositivos sofisticados. Depende del trasfondo y 1d20." },
+        { "id": "aura-autoridad", "name": "Aura de autoridad", "description": "+1 Carisma, +1 Comunicación, +1 Manipulación." },
+        { "id": "dominacion-aerea", "name": "Dominación aérea", "description": "+1 en ATQ, Fuerza, Destreza y daño estando en el aire." },
+        { "id": "control-aereo", "name": "Control aéreo", "description": "Manipular el viento. 1d20 para efectividad. Puede sufrir daño aliado." }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "guerrero",
+      "name": "Guerrero",
+      "description": "Combatientes formidables, especializados en el arte de la guerra y el combate cuerpo a cuerpo. Destacan por su fuerza, resistencia y habilidad para manejar una amplia variedad de armas. +3 MOV.",
+      "movBonus": 3,
+      "allowedRaces": ["enano", "elfo", "autonomo", "humano", "salamandras", "ranamanos", "aeriano"],
+      "specialRules": null,
+      "talentos": [
+        { "id": "maestria-armas", "name": "Maestría en Armas", "description": "+1 ATQ y daño con cualquier arma cuerpo a cuerpo y a distancia." },
+        { "id": "escudo-protector", "name": "Escudo Protector", "description": "+1 DEF y +1 en Constitución." },
+        { "id": "furia-batalla", "name": "Furia de Batalla", "description": "+1 Fuerza y Destreza." }
+      ]
+    },
+    {
+      "id": "ladron",
+      "name": "Ladrón",
+      "description": "Especialistas en sigilo y el arte del robo. Destacan por moverse sin ser detectado y evitar trampas. +2 MOV.",
+      "movBonus": 2,
+      "allowedRaces": ["enano", "elfo", "humano", "salamandras", "ranamanos", "aeriano"],
+      "specialRules": "Si tu raza es elfo y eliges ser ladrón, obtienes los tres talentos de forma automática.",
+      "talentos": [
+        { "id": "guantes-blancos", "name": "Guantes Blancos", "description": "Manipular cerraduras o mecanismos con sigilo." },
+        { "id": "maestro-sigilo", "name": "Maestro del sigilo", "description": "+2 subterfugio." },
+        { "id": "parkour", "name": "Parkour", "description": "Escalada para lugares difíciles o escapar. 1d20 para efectividad." }
+      ]
+    },
+    {
+      "id": "bardo",
+      "name": "Bardo",
+      "description": "Artistas versátiles y encantadores. Diplomáticos naturales que pueden inspirar o desmoralizar a través de su arte.",
+      "movBonus": 0,
+      "allowedRaces": ["enano", "elfo", "humano", "salamandras", "ranamanos", "aeriano"],
+      "specialRules": null,
+      "talentos": [
+        { "id": "encanto-melodico", "name": "Encanto Melódico", "description": "+2 manipulación, +2 carisma." },
+        { "id": "historias-inspiradoras", "name": "Historias inspiradoras", "description": "Fortalecer y curar aliados con relatos. 1d20 (±10 ventaja/desventaja). 2d8 en vez de 2d20." },
+        { "id": "mente-aguda", "name": "Mente aguda", "description": "+1 instinto, +1 inteligencia." }
+      ]
+    },
+    {
+      "id": "hechicero",
+      "name": "Hechicero",
+      "description": "Canalizan poderes arcanos para lanzar hechizos. Realizan hazañas sobrenaturales. Ranamanos, Salamandras y Elfos tienen talentos específicos.",
+      "movBonus": 0,
+      "allowedRaces": ["enano", "elfo", "humano", "salamandras", "ranamanos", "aeriano"],
+      "specialRules": "No autónomos. Anfibios y Elfos tienen talentos especiales en lugar de los estándar.",
+      "talentos": [
+        { "id": "concentracion", "name": "Concentración", "description": "Duplica INT y MAN. En combate pierde un turno." },
+        { "id": "sabiduria-magica", "name": "Sabiduría Mágica", "description": "+1 alerta y +1 instinto." },
+        { "id": "reserva-esencia", "name": "Reserva De Esencia", "description": "+5 Maná a cambio de 1 PV." }
+      ]
+    },
+    {
+      "id": "cazarecompensas",
+      "name": "Cazarrecompensas",
+      "description": "Rastreadores implacables que persiguen criminales y fugitivos. Combinan combate, negociación y estrategia. +1 MOV.",
+      "movBonus": 1,
+      "allowedRaces": ["enano", "elfo", "autonomo", "humano", "salamandras", "ranamanos", "aeriano"],
+      "specialRules": null,
+      "talentos": [
+        { "id": "rastreador-incansable", "name": "Rastreador incansable", "description": "+1 constitución, +1 destreza, +2 supervivencia." },
+        { "id": "superviviente-letal", "name": "Superviviente letal", "description": "Siempre gana en desafíos de supervivencia." },
+        { "id": "negociador-contratos", "name": "Negociador de contratos", "description": "+2 Carisma, +1 comunicación." }
+      ]
+    },
+    {
+      "id": "aventurero",
+      "name": "Aventurero",
+      "description": "Diseñada para quienes confían en su ingenio y habilidades naturales. Ideal para autosuficiencia y astucia.",
+      "movBonus": 0,
+      "allowedRaces": ["enano", "elfo", "autonomo", "humano", "salamandras", "ranamanos", "aeriano"],
+      "specialRules": "Sin talentos de clase específicos. Se apoyan en astucia e instintos.",
+      "talentos": []
+    }
+  ],
+  "hechiceroSpecialTalents": {
+    "ranamanos": [
+      { "id": "veneno-etereo", "name": "Veneno Etéreo", "description": "Infundir hechizos con veneno mágico que debilita o confunde. Puede afectar contrincantes o aliados." },
+      { "id": "aliento-nebulo", "name": "Aliento Nébulo", "description": "Exhalar bruma mística que confunde y desorienta enemigos, ocultando aliados." }
+    ],
+    "salamandras": [
+      { "id": "carapacho-acuatico", "name": "Carapacho Acuático", "description": "Invocar esfera de protección acuática alrededor de un individuo, creando escudo con 10 PV." },
+      { "id": "llamada-leviatan", "name": "Llamada del Leviatán", "description": "Invocar salamandra gigante con 25 PV y 10 ATQ. Utiliza todo el maná." }
+    ],
+    "elfo": [
+      { "id": "metamorfosis-silvestre", "name": "Metamorfosis Silvestre", "description": "Transformarse en diferentes animales con habilidades físicas y sentidos mejorados." },
+      { "id": "ilusion-lunar", "name": "Ilusión Lunar", "description": "Crear ilusiones potentes que desorientan o encantan. Solo de noche." },
+      { "id": "poderes-elementales", "name": "Poderes elementales", "description": "Controlar los cuatro elementos para combate y curación." }
+    ]
+  },
+  "factions": [
+    { "id": "reino-del-sol", "name": "Reino del Sol", "description": "Bastión de la humanidad. Centro de innovación, cultura y poder político. Los humanos prosperan bajo unidad y progreso." },
+    { "id": "confederacion-manantial", "name": "Confederación Manantial", "description": "Unión de ciudades-estado salamandra. Armonía y cooperación. Autonomía local con principios comunes. Simbiosis con el Reino del Sol." },
+    { "id": "mensajeros-de-dios", "name": "Los Mensajeros de Dios", "description": "Culto extremista antropocéntrico. Humanos divinos y superiores. Buscan subyugar o erradicar otras razas." },
+    { "id": "legion-arborea", "name": "Legión Arbórea", "description": "Elfos descontentos. Frente unido por autonomía y respeto. Restaurar dignidad y libertad en los antiguos bosques." },
+    { "id": "las-sombras", "name": "Las Sombras", "description": "Renegados y forajidos de todas las razas. Operan desde las sombras. Subversión, espionaje y robo." },
+    { "id": "enclave-urindar", "name": "Enclave Urindar", "description": "Sociedad secreta ranamana en el lago Urindar. Comunidad pacífica. Preservar cultura en secreto." },
+    { "id": "enviados-celestiales", "name": "Enviados Celestiales", "description": "Aerianos que manipulan otras razas. Falsa misión celestial. Ocultar tecnología que permite volar." }
+  ],
+  "equipment": {
+    "armor": [
+      { "id": "cuero", "name": "Cuero", "defense": 2, "movCost": 5 },
+      { "id": "cota-malla", "name": "Cota de malla", "defense": 4, "movCost": 10 },
+      { "id": "placas", "name": "Placas", "defense": 6, "movCost": 20 },
+      { "id": "escudo", "name": "Escudo", "defense": 1, "movCost": 12 }
+    ],
+    "weaponsMelee": [
+      { "id": "hacha-batalla", "name": "Hacha de Batalla", "damage": "1d8", "cost": "5 mo" },
+      { "id": "porra", "name": "Porra", "damage": "1d4", "cost": "0 mo" },
+      { "id": "daga", "name": "Daga", "damage": "1d4", "cost": "2 mo" },
+      { "id": "martillo-guerra", "name": "Martillo de Guerra", "damage": "1d4+1", "cost": "1 mo" },
+      { "id": "maza-pesada", "name": "Maza Pesada", "damage": "1d6", "cost": "10 mo" },
+      { "id": "lanza", "name": "Lanza", "damage": "1d6", "cost": "1 mo" },
+      { "id": "baston", "name": "Bastón (a dos manos)", "damage": "1d6", "cost": "0 mo" },
+      { "id": "espada-larga", "name": "Espada Larga", "damage": "1d8", "cost": "15 mo" },
+      { "id": "espada-corta", "name": "Espada Corta", "damage": "1d6", "cost": "8 mo" },
+      { "id": "espada-dos-manos", "name": "Espada a dos manos", "damage": "1d10", "cost": "30 mo" }
+    ],
+    "weaponsRanged": [
+      { "id": "arco", "name": "Arco", "damage": "1d6", "shotsPerRound": 2, "range": "60 m", "cost": "15 mo" },
+      { "id": "ballesta-ligera", "name": "Ballesta ligera", "damage": "1d4+1", "shotsPerRound": 1, "range": "70 m", "cost": "12 mo" },
+      { "id": "daga-proyectil", "name": "Daga (proyectil)", "damage": "1d4", "shotsPerRound": 1, "range": "4 m", "cost": "2 mo" },
+      { "id": "honda", "name": "Honda", "damage": "1d4", "shotsPerRound": 1, "range": "20 m", "cost": "2 mp" },
+      { "id": "lanza-proyectil", "name": "Lanza (proyectil)", "damage": "1d6", "shotsPerRound": 1, "range": "8 m", "cost": "1 mo" }
+    ],
+    "items": [
+      "Aceite para quemar", "Antorcha", "Cantimplora", "Carcaj y 20 flechas", "Cuerda común",
+      "Espejo pequeño de acero", "Garfio de escalada", "Herramientas de ladrón", "Instrumento Musical",
+      "Libro de conjuros", "Mochila", "Mapa", "Palanca", "Pico de hierro", "Raciones de viaje",
+      "Raciones comunes", "Vendas para heridas (x1)", "Yesca y Pedernal", "Comida Corriente",
+      "Botella de vino", "Jarra de cerveza"
+    ]
+  },
+  "movByRace": {
+    "enano": 60,
+    "elfo": 30,
+    "autonomo": 40,
+    "humano": 50,
+    "salamandras": 25,
+    "ranamanos": 25,
+    "aeriano": 20
+  },
+  "instintos": [
+    { "attr": "FUE", "examples": "Resistir la paralización, resistir la petrificación" },
+    { "attr": "DES", "examples": "Evitar caer por un pozo, esquivar proyectil, evitar bola de fuego" },
+    { "attr": "CON", "examples": "Resistir veneno, enfermedad, evitar contagio" },
+    { "attr": "INT", "examples": "Resistir control mental sutil" },
+    { "attr": "SAB", "examples": "Resistirse a ilusión, evitar glifo mágico" },
+    { "attr": "CAR", "examples": "Control mental directo, influencia evidente" }
+  ],
+  "levelTable": [
+    { "level": 1, "milestone": false, "guerrero": { "atq": 0, "pod": 0, "ins": 1 }, "hechicero": { "atq": 0, "pod": 1, "ins": 0 }, "cazarecompensas": { "atq": 0, "pod": 0, "ins": 0 }, "bardo": { "atq": 0, "pod": 0, "ins": 0 }, "ladron": { "atq": 0, "pod": 0, "ins": 1 }, "aventurero": { "atq": 0, "pod": 0, "ins": 0 } },
+    { "level": 2, "milestone": false, "guerrero": { "atq": 1, "pod": 0, "ins": 2 }, "hechicero": { "atq": 0, "pod": 2, "ins": 1 }, "cazarecompensas": { "atq": 1, "pod": 0, "ins": 1 }, "bardo": { "atq": 0, "pod": 0, "ins": 1 }, "ladron": { "atq": 0, "pod": 0, "ins": 2 }, "aventurero": { "atq": 0, "pod": 0, "ins": 1 } },
+    { "level": 3, "milestone": false, "guerrero": { "atq": 1, "pod": 0, "ins": 3 }, "hechicero": { "atq": 0, "pod": 4, "ins": 2 }, "cazarecompensas": { "atq": 3, "pod": 0, "ins": 2 }, "bardo": { "atq": 0, "pod": 0, "ins": 2 }, "ladron": { "atq": 0, "pod": 0, "ins": 4 }, "aventurero": { "atq": 1, "pod": 0, "ins": 2 } },
+    { "level": 4, "milestone": false, "guerrero": { "atq": 2, "pod": 0, "ins": 4 }, "hechicero": { "atq": 1, "pod": 5, "ins": 3 }, "cazarecompensas": { "atq": 3, "pod": 0, "ins": 4 }, "bardo": { "atq": 0, "pod": 0, "ins": 3 }, "ladron": { "atq": 0, "pod": 0, "ins": 5 }, "aventurero": { "atq": 1, "pod": 0, "ins": 3 } },
+    { "level": 5, "milestone": false, "guerrero": { "atq": 2, "pod": 0, "ins": 5 }, "hechicero": { "atq": 1, "pod": 7, "ins": 4 }, "cazarecompensas": { "atq": 3, "pod": 0, "ins": 5 }, "bardo": { "atq": 1, "pod": 0, "ins": 4 }, "ladron": { "atq": 1, "pod": 0, "ins": 6 }, "aventurero": { "atq": 2, "pod": 0, "ins": 4 } },
+    { "level": 6, "milestone": true, "guerrero": { "atq": 3, "pod": 0, "ins": 6 }, "hechicero": { "atq": 2, "pod": 8, "ins": 5 }, "cazarecompensas": { "atq": 3, "pod": 0, "ins": 6 }, "bardo": { "atq": 1, "pod": 0, "ins": 5 }, "ladron": { "atq": 1, "pod": 0, "ins": 7 }, "aventurero": { "atq": 3, "pod": 0, "ins": 5 } },
+    { "level": 7, "milestone": false, "guerrero": { "atq": 4, "pod": 0, "ins": 7 }, "hechicero": { "atq": 2, "pod": 10, "ins": 6 }, "cazarecompensas": { "atq": 4, "pod": 0, "ins": 7 }, "bardo": { "atq": 1, "pod": 0, "ins": 6 }, "ladron": { "atq": 2, "pod": 0, "ins": 6 }, "aventurero": { "atq": 3, "pod": 0, "ins": 5 } },
+    { "level": 8, "milestone": false, "guerrero": { "atq": 5, "pod": 0, "ins": 8 }, "hechicero": { "atq": 3, "pod": 12, "ins": 7 }, "cazarecompensas": { "atq": 5, "pod": 0, "ins": 8 }, "bardo": { "atq": 2, "pod": 0, "ins": 7 }, "ladron": { "atq": 2, "pod": 0, "ins": 7 }, "aventurero": { "atq": 4, "pod": 0, "ins": 5 } },
+    { "level": 9, "milestone": true, "guerrero": { "atq": 6, "pod": 0, "ins": 9 }, "hechicero": { "atq": 3, "pod": 14, "ins": 8 }, "cazarecompensas": { "atq": 6, "pod": 0, "ins": 9 }, "bardo": { "atq": 3, "pod": 0, "ins": 7 }, "ladron": { "atq": 4, "pod": 0, "ins": 8 }, "aventurero": { "atq": 4, "pod": 0, "ins": 5 } },
+    { "level": 10, "milestone": true, "guerrero": { "atq": 7, "pod": 0, "ins": 10 }, "hechicero": { "atq": 3, "pod": 15, "ins": 9 }, "cazarecompensas": { "atq": 6, "pod": 0, "ins": 10 }, "bardo": { "atq": 3, "pod": 0, "ins": 7 }, "ladron": { "atq": 5, "pod": 0, "ins": 8 }, "aventurero": { "atq": 5, "pod": 0, "ins": 6 } },
+    { "level": 11, "milestone": false, "guerrero": { "atq": 7, "pod": 0, "ins": 11 }, "hechicero": { "atq": 4, "pod": 17, "ins": 10 }, "cazarecompensas": { "atq": 6, "pod": 0, "ins": 10 }, "bardo": { "atq": 3, "pod": 0, "ins": 7 }, "ladron": { "atq": 6, "pod": 0, "ins": 9 }, "aventurero": { "atq": 5, "pod": 0, "ins": 7 } },
+    { "level": 12, "milestone": false, "guerrero": { "atq": 8, "pod": 0, "ins": 11 }, "hechicero": { "atq": 4, "pod": 19, "ins": 10 }, "cazarecompensas": { "atq": 6, "pod": 0, "ins": 11 }, "bardo": { "atq": 4, "pod": 0, "ins": 7 }, "ladron": { "atq": 7, "pod": 0, "ins": 9 }, "aventurero": { "atq": 7, "pod": 0, "ins": 7 } },
+    { "level": 13, "milestone": false, "guerrero": { "atq": 9, "pod": 0, "ins": 11 }, "hechicero": { "atq": 4, "pod": 20, "ins": 10 }, "cazarecompensas": { "atq": 7, "pod": 0, "ins": 11 }, "bardo": { "atq": 5, "pod": 0, "ins": 8 }, "ladron": { "atq": 8, "pod": 0, "ins": 11 }, "aventurero": { "atq": 7, "pod": 0, "ins": 8 } },
+    { "level": 14, "milestone": false, "guerrero": { "atq": 9, "pod": 0, "ins": 11 }, "hechicero": { "atq": 5, "pod": 22, "ins": 10 }, "cazarecompensas": { "atq": 8, "pod": 0, "ins": 11 }, "bardo": { "atq": 5, "pod": 0, "ins": 10 }, "ladron": { "atq": 9, "pod": 0, "ins": 11 }, "aventurero": { "atq": 8, "pod": 0, "ins": 10 } }
+  ],
+  "conditionModifiers": {
+    "veneno": { "DEF": -2, "label": "Envenenado" },
+    "sobrecarga": { "mov": -5, "label": "Sobrecarga (peso)" }
+  },
+  "skillUses": [
+    { "id": "alerta", "name": "Alerta", "uses": "Notar algo visible, oír un ruido, buscar en, o registrar un lugar, etc." },
+    { "id": "comunicacion", "name": "Comunicación", "uses": "Influir, motivar, entenderse con otro seres, etc." },
+    { "id": "manipulacion", "name": "Manipulación", "uses": "Abrir cerraduras, inutilizar el mecanismo de una trampa, robar una posesión sin ser descubierto, etc." },
+    { "id": "erudicion", "name": "Erudición", "uses": "Entender un escrito en una lengua antigua, conocer una leyenda local, conocer datos históricos, identificar a una criatura tras verla, etc." },
+    { "id": "subterfugio", "name": "Subterfugio", "uses": "Deslizarse en silencio, ocultarse en las sombras, etc." },
+    { "id": "supervivencia", "name": "Supervivencia", "uses": "Seguir un rastro, orientarse al aire libre, forrajear para conseguir alimentos, etc." }
+  ]
+}
